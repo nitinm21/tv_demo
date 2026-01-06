@@ -248,7 +248,7 @@ export default function ResultsScreen() {
               }}
             >
               <Sparkles className="w-6 h-6" />
-              <span>Apply Profile</span>
+              <span>Apply Mode</span>
             </motion.button>
           ) : (
             <motion.div
